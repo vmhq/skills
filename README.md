@@ -19,12 +19,12 @@ Para hilos de **Reddit** o **X/Twitter** (pegados como texto o por URL).
 
 ### Con `skills` CLI
 ```bash
-npx skills add vmhq/summarizer-skill
+npx skills add vmhq/skills
 ```
 
 ### Manual (Claude Code / Antigravity / `.agents`)
 ```bash
-git clone https://github.com/vmhq/summarizer-skill.git ~/.agents/skills/summarizer
+git clone https://github.com/vmhq/skills.git ~/.agents/skills/summarizer
 ```
 
 Si usas Claude Code o Antigravity, puedes enlazarla desde tu carpeta de skills:
